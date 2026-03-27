@@ -1,0 +1,15 @@
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "Patrik Weichert"
+
+[params]
+  description = "Personal site – hobbies, projects and more"
+
+[params.author]
+  name = "Patrik Weichert"
+  headline = "Hobbies, projects & technology"
+  bio = "Passionate about hydroponics, hiking, IT and everything in between"
+  links = [
+    { github = "https://github.com/weichertlabs" },
+  ]
